@@ -1,0 +1,63 @@
+.apps-container {
+  padding: 2rem;
+  background: #f7f9fc;
+  border-radius: 16px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+  max-width: 700px;
+  margin: 2rem auto;
+}
+
+.apps-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2a3a5e;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.apps-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.app-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+  padding: 1.2rem 1rem;
+  width: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.2s;
+}
+
+.app-card:hover {
+  transform: translateY(-6px) scale(1.04);
+  box-shadow: 0 4px 16px rgba(44, 62, 80, 0.13);
+}
+
+.app-image {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  background: #eaf0fa;
+}
+
+.app-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2a3a5e;
+  text-align: center;
+}
+
+.app-desc {
+  font-size: 0.95rem;
+  color: #5a6a85;
+  margin-top: 0.5rem;
+  text-align: center;
+}

@@ -1,0 +1,54 @@
+.stock-data-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.realtime-stock-container {
+  background: #fff;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.stock-info {
+  margin-bottom: 1rem;
+}
+
+.price-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 1rem 0;
+}
+
+.current-price h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #333;
+}
+
+.price-change {
+  font-weight: bold;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  background: rgba(0,0,0,0.05);
+}
+
+.trading-details {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  font-size: 0.9rem;
+}
+
+.trading-details div {
+  display: flex;
+  flex-direction: column;
+}
+
+.chart-container {
+  height: 200px;
+  margin-top: 1rem;
+}
